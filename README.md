@@ -12,7 +12,9 @@ Simulação de contas bancárias com as operações principais de um banco:
 - Bloqueio de saque e transferência sem saldo suficiente
 - Saldo protegido por encapsulamento: só muda por depósito, saque ou transferência
 
-Arquivos: `ContaBancaria.java` (a classe) e `TesteConta.java` (os testes).
+- Classe `Banco` que guarda várias contas em uma lista (`ArrayList`)
+
+Arquivos: `ContaBancaria.java` (a classe), `Banco.java` (a lista de contas) e `TesteConta.java` (os testes).
 
 ## Exercícios de lógica
 
@@ -33,6 +35,5 @@ o método `main` de qualquer classe, por exemplo `TesteConta`.
 
 ## Próximos passos
 
-- Classe Banco com lista de contas (ArrayList)
 - Tratamento de exceções
 - Testes unitários com JUnit
